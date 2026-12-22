@@ -1,0 +1,156 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Crafterz Prime Tech — Apple-Style White & Black Design System
+ * Pure Black:  #000000
+ * Charcoal:    #0D0D0D / #1D1D1F
+ * Pure White:  #FFFFFF
+ * Soft White:  #F5F5F7
+ * Muted Grey:  #86868B / #6E6E73
+ */
+
+@layer base {
+  :root {
+    --charcoal: 0 0% 0%;
+    --lemon: 0 0% 100%;
+    --lavender: 0 0% 100%;
+    --electric: 0 0% 7%;
+    --cyan: 0 0% 100%;
+
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+
+    --card: 0 0% 6%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 0 0% 7%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 0 0% 100%;
+    --primary-foreground: 0 0% 0%;
+
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 12%;
+    --muted-foreground: 240 2% 54%;
+
+    --accent: 0 0% 100%;
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 158 64% 45%;
+    --success-foreground: 0 0% 0%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 0%;
+
+    --border: 0 0% 16%;
+    --input: 0 0% 9%;
+    --ring: 0 0% 100%;
+
+    --radius: 1rem;
+
+    --sidebar-background: 0 0% 0%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 0 0% 100%;
+    --sidebar-primary-foreground: 0 0% 0%;
+    --sidebar-accent: 0 0% 10%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 0 0% 16%;
+    --sidebar-ring: 0 0% 100%;
+
+    --gradient-primary: linear-gradient(180deg, #000000 0%, #0d0d0d 100%);
+    --gradient-accent: linear-gradient(135deg, #ffffff 0%, #a1a1a6 100%);
+    --gradient-hero: linear-gradient(180deg, #000000 0%, #0a0a0a 100%);
+    --gradient-card: linear-gradient(180deg, #0d0d0d 0%, #070707 100%);
+
+    --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.45);
+    --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.65);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-white selection:text-black;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    letter-spacing: -0.03em;
+  }
+}
+
+@layer components {
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(180deg, #ffffff 0%, #86868b 100%);
+  }
+
+  .text-gradient-primary {
+    color: #ffffff;
+  }
+
+  .bg-hero-gradient {
+    background: linear-gradient(180deg, #000000 0%, #0d0d0d 100%);
+  }
+
+  .bg-card-gradient {
+    background-color: #0d0d0d;
+  }
+
+  .glass {
+    @apply bg-black/85 backdrop-blur-xl border-b border-white/[0.08];
+  }
+
+  .glass-dark {
+    @apply bg-[#0d0d0d]/95 border border-white/[0.08];
+  }
+
+  .btn-shimmer {
+    background-color: #ffffff;
+    color: #000000;
+    transition: background-color 0.25s ease, transform 0.2s ease;
+  }
+
+  .btn-shimmer:hover {
+    background-color: #e5e5e7;
+  }
+
+  @keyframes heroFadeUp {
+    from {
+      transform: translate3d(0, 12px, 0);
+    }
+    to {
+      transform: translate3d(0, 0, 0);
+    }
+  }
+
+  .animate-hero-up {
+    animation: heroFadeUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-hero-up {
+    animation: none;
+  }
+}

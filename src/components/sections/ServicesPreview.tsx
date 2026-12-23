@@ -113,7 +113,7 @@ export function ServicesPreview() {
   const activeService = services[activeIndex];
 
   return (
-    <section className="py-14 md:py-28 bg-white text-[#1d1d1f] border-b border-black/[0.08]">
+    <section className="py-14 md:py-28 bg-white text-[#1d1d1f] border-b border-black/[0.08] overflow-x-hidden">
       <div className="container mx-auto px-4">
         {/* Header */}
         <m.div
@@ -138,7 +138,7 @@ export function ServicesPreview() {
         {/* Interactive Feature Stage */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 sm:gap-10 lg:gap-14 items-center">
           {/* Left Interactive Selector List */}
-          <div className="lg:col-span-5 divide-y divide-black/[0.08] border-y border-black/[0.08]">
+          <div className="lg:col-span-5 min-w-0 w-full divide-y divide-black/[0.08] border-y border-black/[0.08]">
             {services.map((service, index) => {
               const isSelected = index === activeIndex;
               return (
@@ -162,8 +162,8 @@ export function ServicesPreview() {
                       className="absolute left-0 top-2.5 bottom-2.5 w-0.5 origin-top rounded-full bg-[#1d1d1f]"
                     />
                   )}
-                  <div className="flex items-center justify-between gap-4">
-                    <div className="flex items-center gap-3.5">
+                  <div className="flex items-center justify-between gap-3 sm:gap-4 min-w-0">
+                    <div className="flex items-center gap-3 sm:gap-3.5 min-w-0">
                       <service.icon
                         className={`w-4 h-4 flex-shrink-0 transition-transform duration-300 ${
                           isSelected
@@ -172,7 +172,7 @@ export function ServicesPreview() {
                         }`}
                       />
                       <span
-                        className={`text-base md:text-lg font-display font-semibold transition-colors ${
+                        className={`text-sm sm:text-base md:text-lg font-display font-semibold transition-colors truncate ${
                           isSelected
                             ? "text-[#1d1d1f]"
                             : "text-[#6e6e73] group-hover:text-[#1d1d1f]"
@@ -214,9 +214,9 @@ export function ServicesPreview() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.5 }}
-            className="lg:col-span-7"
+            className="lg:col-span-7 min-w-0 w-full"
           >
-            <div className="relative rounded-2xl sm:rounded-[28px] overflow-hidden bg-[#f5f5f7] border border-black/[0.08] shadow-[0_16px_48px_rgba(0,0,0,0.08)] aspect-[4/3] min-h-[290px] sm:min-h-0">
+            <div className="relative w-full max-w-full rounded-2xl sm:rounded-[28px] overflow-hidden bg-[#f5f5f7] border border-black/[0.08] shadow-[0_16px_48px_rgba(0,0,0,0.08)] aspect-[4/3]">
               <AnimatePresence mode="wait">
                 <m.div
                   key={activeService.title}
@@ -230,26 +230,26 @@ export function ServicesPreview() {
                     src={activeService.image}
                     alt={`${activeService.title} — ${activeService.description}`}
                     title={activeService.title}
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover object-center"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/50 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/45 to-transparent" />
                   <m.div
                     initial={{ opacity: 0, y: 10 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.25, delay: 0.06 }}
-                    className="absolute bottom-6 left-6 right-6 md:bottom-8 md:left-8 md:right-8 text-white"
+                    className="absolute bottom-3.5 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 md:bottom-8 md:left-8 md:right-8 text-white"
                   >
-                    <p className="text-xs uppercase tracking-[0.2em] text-white/85 mb-2">
+                    <p className="text-[10px] sm:text-xs uppercase tracking-[0.2em] text-white/85 mb-1 sm:mb-2">
                       {String(activeIndex + 1).padStart(2, "0")} / 0{services.length}
                     </p>
-                    <h3 className="text-2xl md:text-3xl font-display font-semibold mb-3">
+                    <h3 className="text-lg sm:text-2xl md:text-3xl font-display font-semibold mb-2 sm:mb-3">
                       {activeService.title}
                     </h3>
-                    <div className="flex flex-wrap gap-1.5 mb-4">
+                    <div className="flex flex-wrap gap-1 sm:gap-1.5 mb-2.5 sm:mb-4">
                       {activeService.highlights.map((item) => (
                         <span
                           key={item}
-                          className="px-2.5 py-1 rounded-full bg-white/15 backdrop-blur-sm text-[11px] font-medium text-white"
+                          className="px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-full bg-white/15 backdrop-blur-sm text-[10px] sm:text-[11px] font-medium text-white"
                         >
                           {item}
                         </span>
@@ -257,7 +257,7 @@ export function ServicesPreview() {
                     </div>
                     <Link
                       to={activeService.href}
-                      className="inline-flex items-center gap-1 py-1 text-sm font-medium text-white hover:underline group"
+                      className="inline-flex items-center gap-1 py-0.5 sm:py-1 text-xs sm:text-sm font-medium text-white hover:underline group"
                     >
                       Explore {activeService.title}
                       <ChevronRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />

@@ -228,7 +228,7 @@ const Services = () => {
                   }`}
                 >
                   <div
-                    className={`lg:col-span-6 ${
+                    className={`lg:col-span-6 min-w-0 w-full ${
                       index % 2 === 1 ? "lg:order-2" : ""
                     }`}
                   >
@@ -291,21 +291,21 @@ const Services = () => {
                   </div>
 
                   <div
-                    className={`lg:col-span-6 ${
+                    className={`lg:col-span-6 min-w-0 w-full ${
                       index % 2 === 1 ? "lg:order-1" : ""
                     }`}
                   >
                     <m.div
                       whileHover={{ scale: 1.015 }}
                       transition={{ duration: 0.35, ease: "easeOut" }}
-                      className="aspect-[4/3] rounded-[22px] overflow-hidden shadow-xl group"
+                      className="w-full max-w-full aspect-[4/3] rounded-2xl sm:rounded-[22px] overflow-hidden shadow-xl group"
                     >
                       <ServiceImage
                         src={service.image}
                         alt={`${service.title} — ${service.description}`}
                         title={service.title}
                         isLight={isLight}
-                        className="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-700"
+                        className="w-full h-full object-cover object-center group-hover:scale-[1.04] transition-transform duration-700"
                       />
                     </m.div>
                   </div>

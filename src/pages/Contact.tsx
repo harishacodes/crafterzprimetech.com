@@ -157,6 +157,7 @@ const Contact = () => {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.5 }}
+                className="min-w-0"
               >
                 <span className="text-[#6e6e73] font-semibold text-xs uppercase tracking-widest">
                   Direct Channels
@@ -252,7 +253,7 @@ const Contact = () => {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.5 }}
-                className="p-5 sm:p-8 md:p-10 rounded-2xl sm:rounded-3xl bg-[#f5f5f7] border border-black/[0.08] shadow-sm space-y-4"
+                className="min-w-0 p-5 sm:p-8 md:p-10 rounded-2xl sm:rounded-3xl bg-[#f5f5f7] border border-black/[0.08] shadow-sm space-y-4"
               >
                 <div>
                   <h2 className="text-2xl font-display font-bold text-[#1d1d1f]">

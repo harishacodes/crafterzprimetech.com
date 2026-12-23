@@ -60,8 +60,9 @@ export function Footer() {
               />
             </Link>
             <p className="text-[#86868b] text-xs leading-relaxed max-w-xs">
-              Transforming ideas into powerful digital solutions. We craft
-              exceptional web and mobile experiences that drive business growth.
+              Crafterz Prime Tech (CPT) transforms ideas into powerful digital
+              solutions. We craft web, mobile, AI, and creative experiences that
+              drive business growth.
             </p>
             <div className="space-y-2 pt-2 text-xs">
               <a

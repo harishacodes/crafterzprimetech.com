@@ -38,15 +38,16 @@ const About = () => {
       <MotionProvider>
         <SEO
           title="About Us"
-          description="Learn about Crafterz Prime Tech's mission, vision, and core values building transformative digital products for businesses worldwide."
+          description="Learn about Crafterz Prime Tech (CPT)'s mission, vision, and core values building transformative digital products for businesses worldwide."
           path="/about"
-          keywords="about Crafterz Prime Tech, software engineering team, digital transformation agency, Coimbatore"
+          keywords="about Crafterz Prime Tech, CPT, software engineering team, digital transformation agency, Coimbatore"
           structuredData={{
             "@context": "https://schema.org",
             "@type": "AboutPage",
-            name: "About Crafterz Prime Tech",
+            name: "About Crafterz Prime Tech (CPT)",
+            alternateName: "CPT",
             description:
-              "Mission, vision, and core values of Crafterz Prime Tech.",
+              "Mission, vision, and core values of Crafterz Prime Tech (CPT).",
           }}
         />
         {/* Hero */}

@@ -22,7 +22,7 @@ export function HeroSection() {
         {/* Centered Editorial Keynote Header — zero-JS CSS entrance for instant LCP */}
         <div className="max-w-4xl mx-auto text-center animate-hero-up">
           <p className="text-xs md:text-sm font-medium tracking-[0.2em] uppercase text-[#86868b] mb-3">
-            Crafterz Prime Tech
+            Crafterz Prime Tech (CPT)
           </p>
 
           <h1 className="text-[2.15rem] sm:text-6xl md:text-7xl lg:text-[5rem] font-display font-semibold tracking-[-0.035em] leading-[1.05] sm:leading-[1.03] text-white mb-4">

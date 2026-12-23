@@ -51,16 +51,18 @@ const Index = () => {
   return (
     <Layout>
       <SEO
-        title="Crafterz Prime Tech | Digital Product & Engineering Studio"
-        description="Crafterz Prime Tech delivers cutting-edge web development, mobile apps, UI/UX design, cloud infrastructure, cybersecurity, and AI solutions that transform businesses."
+        title="Crafterz Prime Tech (CPT) | Digital Product & Engineering Studio"
+        description="Crafterz Prime Tech (CPT) delivers cutting-edge web development, mobile apps, UI/UX design, AI & ML, cybersecurity, digital marketing, and IT solutions."
         path="/"
-        keywords="Crafterz Prime Tech, web development, mobile app development, UI UX design, cloud solutions, AI engineering, Coimbatore tech agency"
+        keywords="Crafterz Prime Tech, CPT, CPT Tech, web development, mobile app development, UI UX design, AI engineering, Coimbatore tech agency"
         structuredData={{
           "@context": "https://schema.org",
           "@type": "WebSite",
           name: "Crafterz Prime Tech",
+          alternateName: ["CPT", "CPT Tech", "Crafterz"],
+          url: "https://crafterzprimetech-com.vercel.app/",
           description:
-            "Digital Product & Engineering Studio crafting scalable web, mobile, cloud, and AI solutions.",
+            "Crafterz Prime Tech (CPT) — Digital Product & Engineering Studio crafting scalable web, mobile, AI, and digital growth solutions.",
         }}
       />
       <HeroSection />
